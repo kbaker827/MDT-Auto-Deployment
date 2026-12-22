@@ -1,5 +1,7 @@
 # MDT-Auto-Deployment
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Microsoft Deployment Toolkit Auto-Deployment PowerShell Script v3.3
 
 **Warning: This script is intended to run on a clean Windows installation which doesn’t have MDT/ADK installed/configured already. Unexpected results will arise when running on already configured deployment servers.**
